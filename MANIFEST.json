@@ -1,0 +1,10 @@
+{
+  ".gitignore": "18bc3ae74fd446c9d6f311a129e4f95aba146f10432f0ccbd8dc1543753dd36c",
+  "data/archived_ranking_summary.json": "73c7289bd1afb9e68d31aedeb8b4bfcbbdb890682dae4a022340808a2ea30b70",
+  "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
+  "exact_graph.py": "8abba70909c29ebc0724f44726d809ecca486fb5eaae6e757bfdf5ace91622d8",
+  "README.md": "c8f3fd75ed45807dc81231afbe27d71723524cfe52a105c25a98191c5eddb4ab",
+  "reproduce.py": "e1bd56135ab83fca948ebec25d40b1d1657aa5b52ebd0385070b384daa5cc53d",
+  "requirements.txt": "78ec59e1b2dc4064c3e718b8d2f067ff6eb5e9057b87e074a570f53f9ecf46d3",
+  "verify_synthetic.py": "ec642654fd509267189b951c12d6815bfc9f4d6823521dfb37a56205236dafb3"
+}

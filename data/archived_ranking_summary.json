@@ -1,0 +1,36 @@
+{
+  "exact_systems": 120,
+  "lanes": 96,
+  "stages": [
+    {
+      "stage": 0,
+      "cheb_top": 308,
+      "cheb_adjacent": 37347,
+      "combined_top": 308
+    },
+    {
+      "stage": 1,
+      "cheb_top": 365,
+      "cheb_adjacent": 44310,
+      "combined_top": 365
+    },
+    {
+      "stage": 2,
+      "cheb_top": 380,
+      "cheb_adjacent": 46564,
+      "combined_top": 398
+    },
+    {
+      "stage": 3,
+      "cheb_top": 412,
+      "cheb_adjacent": 52073,
+      "combined_top": 416
+    },
+    {
+      "stage": 4,
+      "cheb_top": 438,
+      "cheb_adjacent": 56551,
+      "combined_top": 444
+    }
+  ]
+}
